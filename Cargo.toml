@@ -1,0 +1,15 @@
+[package]
+name = "typr"
+version = "0.1.0-alpha.0"
+edition = "2024"
+description = "A tiny typing test that lives inline in your terminal"
+license = "MIT"
+
+[dependencies]
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+panic = "abort"
+strip = true
